@@ -14,8 +14,8 @@ import sys
 
 # The entry: one line, first person, the eater speaking.
 LINE = (
-    "I held a family vote on eating the last cookie at 2:47 a.m.; "
-    "only I was awake, so it passed 1-0, unanimously."
+    "I called a family vote on the last cookie at 2:47 a.m.; "
+    "everyone asleep abstained, so it passed 1-0, unanimously."
 )
 
 # The gate from the kit: UTF-8 text of 1 to 120 characters.

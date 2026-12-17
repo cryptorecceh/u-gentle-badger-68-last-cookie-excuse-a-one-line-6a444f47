@@ -5,8 +5,8 @@
 [![reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/cryptorecceh/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 
 One line, spoken by the person who ate the last Christmas cookie:
-the decision went to a family vote at 2:47 a.m., when nobody else
-was awake to object, and it passed 1-0, unanimously.
+the decision went to a family vote at 2:47 a.m., everyone asleep
+abstained, and it passed 1-0, unanimously.
 
 ## Run it
 
